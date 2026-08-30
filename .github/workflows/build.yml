@@ -1,18 +1,21 @@
-name: Build Loading Screen
+name: Build Civilisation RP V8
 
 on:
   workflow_dispatch:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
 
 jobs:
   build:
-    name: Build Civilisation Loading Screen
+    name: Build Civilisation RP V8 - Java 25
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout du projet
         uses: actions/checkout@v4
 
       - name: Installer Java 25
@@ -22,22 +25,37 @@ jobs:
           java-version: '25'
           cache: maven
 
-      - name: Vérifier Java
+      - name: Vérifier Java et Maven
         run: |
           java -version
           mvn -version
 
-      - name: Compiler
-        run: mvn --batch-mode --update-snapshots clean package
-
-      - name: Vérifier le JAR
+      - name: Compiler Civilisation RP
         run: |
-          echo "JAR généré :"
-          ls -lah target/*.jar
+          mvn --batch-mode --update-snapshots clean package
 
-      - name: Publier le JAR
+      - name: Afficher les JAR
+        run: |
+          echo "===== JAR GÉNÉRÉS ====="
+          find . -type f -path "*/target/*.jar" \
+            ! -name "*-original.jar" \
+            -print
+
+      - name: Rassembler les plugins
+        run: |
+          rm -rf build-jars
+          mkdir -p build-jars
+
+          find . -type f -path "*/target/*.jar" \
+            ! -name "*-original.jar" \
+            -exec cp {} build-jars/ \;
+
+          echo "===== PLUGINS À INSTALLER ====="
+          ls -lah build-jars
+
+      - name: Publier les plugins
         uses: actions/upload-artifact@v4
         with:
-          name: CivilisationLoadingScreen-Java25
-          path: target/*.jar
+          name: CivilisationRP-V8-Java25
+          path: build-jars/*.jar
           if-no-files-found: error
