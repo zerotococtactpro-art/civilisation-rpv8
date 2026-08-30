@@ -1,0 +1,11 @@
+name: CivilisationProperty
+version: 3.0.0
+main: fr.civilisation.property.CivilisationProperty
+api-version: '26.2'
+depend: [CivilisationCore, CivilisationEconomy]
+commands:
+  parcelle:
+    description: Gestion des parcelles
+permissions:
+  civilisation.property.admin:
+    default: op

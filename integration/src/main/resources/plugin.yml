@@ -1,0 +1,6 @@
+name: CivilisationIntegration
+version: 3.0.0
+main: fr.civilisation.integration.CivilisationIntegration
+api-version: '26.2'
+depend: [CivilisationCore]
+description: Module CivilisationIntegration — prêt pour développement.

@@ -1,0 +1,12 @@
+name: CivilisationCore
+version: 3.0.0
+main: fr.civilisation.core.CivilisationCore
+api-version: '26.2'
+commands:
+  civ:
+    description: Administration Civilisation
+  profil:
+    description: Afficher son profil
+permissions:
+  civilisation.admin:
+    default: op

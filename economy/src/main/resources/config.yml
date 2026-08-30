@@ -1,0 +1,5 @@
+starting-liquid: 0
+starting-bank: 0
+currency: "CR"
+max-balance: 999999999
+max-cash: 1000000

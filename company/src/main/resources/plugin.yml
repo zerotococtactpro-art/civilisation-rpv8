@@ -1,0 +1,6 @@
+name: CivilisationCompany
+version: 3.0.0
+main: fr.civilisation.company.CivilisationCompany
+api-version: '26.2'
+depend: [CivilisationCore]
+description: Module CivilisationCompany — prêt pour développement.

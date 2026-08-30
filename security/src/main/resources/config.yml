@@ -1,0 +1,13 @@
+items:
+  camera:
+    name: "Caméra de surveillance"
+    price: 1500
+  alarm:
+    name: "Alarme antivol"
+    price: 750
+  detector:
+    name: "Détecteur de mouvement"
+    price: 1200
+  safe:
+    name: "Coffre-fort"
+    price: 5000

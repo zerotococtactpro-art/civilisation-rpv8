@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>fr.civilisation</groupId>
+  <artifactId>civilisation-rp</artifactId>
+  <version>3.0.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <properties>
+    <maven.compiler.release>25</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <paper.version>1.21.11-R0.1-SNAPSHOT</paper.version>
+  </properties>
+  <modules>
+    <module>core</module>
+    <module>admin</module>
+    <module>economy</module>
+    <module>banking</module>
+    <module>jobs</module>
+    <module>property</module>
+    <module>security</module>
+    <module>territory</module>
+    <module>trade</module>
+    <module>currency</module>
+    <module>company</module>
+    <module>government</module>
+    <module>ui</module>
+    <module>integration</module>
+  </modules>
+  <repositories>
+    <repository>
+      <id>papermc</id>
+      <url>https://repo.papermc.io/repository/maven-public/</url>
+    </repository>
+  </repositories>
+</project>

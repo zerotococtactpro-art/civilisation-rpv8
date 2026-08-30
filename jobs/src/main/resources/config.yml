@@ -1,0 +1,41 @@
+salary-interval-seconds: 3600
+jobs:
+  mineur:
+    display-name: "Mineur"
+    salary: 250
+    xp:
+      STONE: 1
+      COAL_ORE: 8
+      IRON_ORE: 12
+      GOLD_ORE: 16
+      DIAMOND_ORE: 35
+  bucheron:
+    display-name: "Bûcheron"
+    salary: 225
+    xp:
+      OAK_LOG: 4
+      SPRUCE_LOG: 4
+      BIRCH_LOG: 4
+  fermier:
+    display-name: "Fermier"
+    salary: 200
+    xp:
+      WHEAT: 6
+      CARROTS: 5
+      POTATOES: 5
+  constructeur:
+    display-name: "Constructeur"
+    salary: 300
+    xp:
+      STONE_BRICKS: 2
+      BRICKS: 3
+
+application:
+  enabled: true
+  require-approval: true
+  cooldown-hours: 24
+  max-active-jobs: 1
+
+restrictions:
+  change-requires-leaving: true
+  admin-bypass-permission: civilisation.jobs.admin

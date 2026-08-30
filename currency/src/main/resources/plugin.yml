@@ -1,0 +1,6 @@
+name: CivilisationCurrency
+version: 3.0.0
+main: fr.civilisation.currency.CivilisationCurrency
+api-version: '26.2'
+depend: [CivilisationCore]
+description: Module CivilisationCurrency — prêt pour développement.

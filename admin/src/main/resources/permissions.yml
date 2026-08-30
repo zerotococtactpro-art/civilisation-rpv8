@@ -1,0 +1,70 @@
+# Civilisation RP — hiérarchie staff
+# À utiliser avec un gestionnaire de permissions (ex. LuckPerms).
+#
+# Fonda > Super Admin > Admin > Modo > Helper
+#
+# Le plugin ne crée pas automatiquement les groupes du gestionnaire de permissions.
+# Ce fichier décrit les responsabilités et permissions recommandées.
+
+ranks:
+  fondateur:
+    priority: 100
+    responsibilities:
+      - "Direction totale du serveur"
+      - "Configuration critique"
+      - "Gestion des permissions"
+      - "Accès à tous les outils"
+    permissions:
+      - civilisation.admin.super
+      - civilisation.admin.staff
+      - civilisation.jobs.admin
+      - civilisation.banking.admin
+      - civilisation.property.admin
+
+  superadmin:
+    priority: 80
+    responsibilities:
+      - "Administration technique"
+      - "Sanctions importantes"
+      - "Supervision des systèmes"
+      - "Gestion des agences et propriétés"
+    permissions:
+      - civilisation.admin.super
+      - civilisation.admin.staff
+      - civilisation.jobs.admin
+      - civilisation.banking.admin
+      - civilisation.property.admin
+
+  admin:
+    priority: 60
+    responsibilities:
+      - "Gestion générale"
+      - "Candidatures métiers"
+      - "Support staff"
+      - "Contrôle des joueurs"
+    permissions:
+      - civilisation.admin.staff
+      - civilisation.jobs.admin
+
+  moderateur:
+    priority: 40
+    responsibilities:
+      - "Modération"
+      - "Freeze / unfreeze"
+      - "Téléportation de modération"
+      - "Surveillance"
+    permissions:
+      - civilisation.admin.staff
+
+  helper:
+    priority: 20
+    responsibilities:
+      - "Aide aux joueurs"
+      - "Aucun pouvoir économique ou technique"
+    permissions: []
+
+  joueur:
+    priority: 0
+    responsibilities:
+      - "Joueur RP"
+    permissions: []

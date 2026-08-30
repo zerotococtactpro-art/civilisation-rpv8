@@ -1,0 +1,6 @@
+name: CivilisationTerritory
+version: 3.0.0
+main: fr.civilisation.territory.CivilisationTerritory
+api-version: '26.2'
+depend: [CivilisationCore]
+description: Module CivilisationTerritory — prêt pour développement.

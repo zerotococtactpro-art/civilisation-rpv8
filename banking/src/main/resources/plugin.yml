@@ -1,0 +1,11 @@
+name: CivilisationBanking
+version: 4.0.0
+main: fr.civilisation.banking.CivilisationBanking
+api-version: '26.2'
+depend: [CivilisationCore, CivilisationEconomy]
+commands:
+  banque:
+    description: Agence bancaire physique
+permissions:
+  civilisation.banking.admin:
+    default: op

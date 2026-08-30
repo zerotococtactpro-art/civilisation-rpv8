@@ -1,0 +1,28 @@
+CIVILISATION RP — ARCHITECTURE
+
+CORE
+  -> fondations, profils, API, audit, SQLite
+
+ECONOMY
+  -> liquide + banque
+  -> API EconomyApi
+
+BANKING
+  -> agences physiques
+  -> /banque bloqué hors zone
+  -> GUI
+  -> zones à compléter avec outil admin/positions
+
+JOBS
+  -> métiers, XP, niveaux, salaires
+
+PROPERTY
+  -> parcelles 4x4 chunks = 64x64
+  -> protection de base
+
+SECURITY
+  -> boutique d'équipements
+  -> caméra, alarme, détecteur, coffre
+
+TERRITORY / TRADE / CURRENCY / COMPANY / GOVERNMENT / UI / INTEGRATION
+  -> modules séparés pour développement progressif

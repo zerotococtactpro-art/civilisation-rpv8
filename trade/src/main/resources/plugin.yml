@@ -1,0 +1,6 @@
+name: CivilisationTrade
+version: 3.0.0
+main: fr.civilisation.trade.CivilisationTrade
+api-version: '26.2'
+depend: [CivilisationCore]
+description: Module CivilisationTrade — prêt pour développement.

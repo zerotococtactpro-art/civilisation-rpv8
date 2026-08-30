@@ -1,0 +1,14 @@
+name: CivilisationJobs
+version: 3.0.0
+main: fr.civilisation.jobs.CivilisationJobs
+api-version: '26.2'
+depend: [CivilisationCore, CivilisationEconomy]
+commands:
+  metiers:
+    description: Liste des métiers
+  metier:
+    description: Gestion du métier
+
+permissions:
+  civilisation.jobs.admin:
+    default: op

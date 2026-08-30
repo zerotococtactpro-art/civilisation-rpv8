@@ -1,0 +1,6 @@
+name: CivilisationUI
+version: 3.0.0
+main: fr.civilisation.ui.CivilisationUI
+api-version: '26.2'
+depend: [CivilisationCore]
+description: Module CivilisationUI — prêt pour développement.

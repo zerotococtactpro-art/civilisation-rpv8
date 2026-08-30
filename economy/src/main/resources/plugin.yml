@@ -1,0 +1,17 @@
+name: CivilisationEconomy
+version: 3.0.0
+main: fr.civilisation.economy.CivilisationEconomy
+api-version: '26.2'
+depend: [CivilisationCore]
+commands:
+  argent:
+    description: Voir son argent
+  liquide:
+    description: Voir son argent liquide
+  economie:
+    description: Voir son compte
+  eco:
+    description: Administration économie
+permissions:
+  civilisation.economy.admin:
+    default: op

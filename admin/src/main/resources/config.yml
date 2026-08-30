@@ -1,0 +1,17 @@
+# CivilisationAdmin
+# Les permissions doivent être données uniquement au staff de confiance.
+
+staff-chat-prefix: "§c[STAFF] §f"
+
+security:
+  log-admin-actions: true
+  hide-sensitive-actions: false
+  teleport-confirmation-seconds: 3
+
+modules:
+  economy: true
+  banking: true
+  jobs: true
+  property: true
+  security: true
+  territory: true

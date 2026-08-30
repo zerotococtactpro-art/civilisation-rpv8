@@ -1,0 +1,16 @@
+name: CivilisationAdmin
+version: 3.1.0
+main: fr.civilisation.admin.CivilisationAdmin
+api-version: '26.2'
+depend: [CivilisationCore]
+commands:
+  admin:
+    description: Panneau d'administration Civilisation
+    aliases: [cadmin]
+permissions:
+  civilisation.admin:
+    default: op
+  civilisation.admin.staff:
+    default: op
+  civilisation.admin.super:
+    default: op

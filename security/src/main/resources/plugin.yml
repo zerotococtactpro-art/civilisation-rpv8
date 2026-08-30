@@ -1,0 +1,8 @@
+name: CivilisationSecurity
+version: 3.0.0
+main: fr.civilisation.security.CivilisationSecurity
+api-version: '26.2'
+depend: [CivilisationCore, CivilisationEconomy]
+commands:
+  securite:
+    description: Boutique et équipements de sécurité
